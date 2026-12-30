@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screen Ambient Light</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="control-panel">
+
+    <header class="panel-header">
+      <div class="header-info">
+        <div class="eyebrow">DESKTOP LIGHTING SYSTEM</div>
+        <h1>Ambient Light<span>.</span></h1>
+        <p>Your personal atmosphere controller.</p>
+      </div>
+
+      <div class="window-controls">
+        <button id="minimizeBtn" title="Minimize panel">−</button>
+        <button id="closeBtn" title="Close application">×</button>
+      </div>
+    </header>
+
+    <div class="notice">
+      <strong>HOW TO USE</strong>
+      <p>
+        Drag each lamp using its small handle.
+        Press Ctrl + Shift + L to let mouse clicks pass
+        through the overlay. Press it again to edit.
+      </p>
+    </div>
+
+    <div class="section-heading">
+      <h2>Light Controllers</h2>
+      <span>04 LIGHTS</span>
+    </div>
+
+    <section class="lamp-card" data-lamp="top">
+      <div class="lamp-title">
+        <span class="lamp-icon">↑</span>
+        <div><h3>Top Light</h3><small>Upper edge</small></div>
+        <span class="lamp-state">ACTIVE</span>
+      </div>
+      <label>Color <input type="color" data-control="color" value="#ffd6a0"></label>
+      <label>Brightness <output data-output="brightness">65%</output>
+        <input type="range" data-control="brightness" min="0" max="100" value="65">
+      </label>
+      <label>Length <output data-output="length">85%</output>
+        <input type="range" data-control="length" min="10" max="100" value="85">
+      </label>
+      <label>Thickness <output data-output="thickness">18 px</output>
+        <input type="range" data-control="thickness" min="4" max="50" value="18">
+      </label>
+      <label>Rotation <output data-output="rotation">0°</output>
+        <input type="range" data-control="rotation" min="-45" max="45" value="0">
+      </label>
+    </section>
+
+    <section class="lamp-card" data-lamp="right">
+      <div class="lamp-title">
+        <span class="lamp-icon">→</span>
+        <div><h3>Right Light</h3><small>Right edge</small></div>
+        <span class="lamp-state">ACTIVE</span>
+      </div>
+      <label>Color <input type="color" data-control="color" value="#a7c7ff"></label>
+      <label>Brightness <output data-output="brightness">65%</output>
+        <input type="range" data-control="brightness" min="0" max="100" value="65">
+      </label>
+      <label>Length <output data-output="length">85%</output>
+        <input type="range" data-control="length" min="10" max="100" value="85">
+      </label>
+      <label>Thickness <output data-output="thickness">18 px</output>
+        <input type="range" data-control="thickness" min="4" max="50" value="18">
+      </label>
+      <label>Rotation <output data-output="rotation">0°</output>
+        <input type="range" data-control="rotation" min="-45" max="45" value="0">
+      </label>
+    </section>
+
+    <section class="lamp-card" data-lamp="bottom">
+      <div class="lamp-title">
+        <span class="lamp-icon">↓</span>
+        <div><h3>Bottom Light</h3><small>Lower edge</small></div>
+        <span class="lamp-state">ACTIVE</span>
+      </div>
+      <label>Color <input type="color" data-control="color" value="#ffb6c1"></label>
+      <label>Brightness <output data-output="brightness">65%</output>
+        <input type="range" data-control="brightness" min="0" max="100" value="65">
+      </label>
+      <label>Length <output data-output="length">85%</output>
+        <input type="range" data-control="length" min="10" max="100" value="85">
+      </label>
+      <label>Thickness <output data-output="thickness">18 px</output>
+        <input type="range" data-control="thickness" min="4" max="50" value="18">
+      </label>
+      <label>Rotation <output data-output="rotation">0°</output>
+        <input type="range" data-control="rotation" min="-45" max="45" value="0">
+      </label>
+    </section>
+
+    <section class="lamp-card" data-lamp="left">
+      <div class="lamp-title">
+        <span class="lamp-icon">←</span>
+        <div><h3>Left Light</h3><small>Left edge</small></div>
+        <span class="lamp-state">ACTIVE</span>
+      </div>
+      <label>Color <input type="color" data-control="color" value="#b9a7ff"></label>
+      <label>Brightness <output data-output="brightness">65%</output>
+        <input type="range" data-control="brightness" min="0" max="100" value="65">
+      </label>
+      <label>Length <output data-output="length">85%</output>
+        <input type="range" data-control="length" min="10" max="100" value="85">
+      </label>
+      <label>Thickness <output data-output="thickness">18 px</output>
+        <input type="range" data-control="thickness" min="4" max="50" value="18">
+      </label>
+      <label>Rotation <output data-output="rotation">0°</output>
+        <input type="range" data-control="rotation" min="-45" max="45" value="0">
+      </label>
+    </section>
+
+    <footer class="panel-footer">
+      <button id="resetAll">Reset All Lights</button>
+      <p>SCREEN AMBIENT LIGHT · VERSION 2.0</p>
+    </footer>
+
+  </main>
+
+  <div class="lamp-layer">
+    <div class="lamp" data-side="top">
+      <div class="lamp-glow"></div>
+      <div class="lamp-bar"></div>
+      <div class="drag-handle" title="Drag to move"></div>
+    </div>
+
+    <div class="lamp" data-side="right">
+      <div class="lamp-glow"></div>
+      <div class="lamp-bar"></div>
+      <div class="drag-handle" title="Drag to move"></div>
+    </div>
+
+    <div class="lamp" data-side="bottom">
+      <div class="lamp-glow"></div>
+      <div class="lamp-bar"></div>
+      <div class="drag-handle" title="Drag to move"></div>
+    </div>
+
+    <div class="lamp" data-side="left">
+      <div class="lamp-glow"></div>
+      <div class="lamp-bar"></div>
+      <div class="drag-handle" title="Drag to move"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

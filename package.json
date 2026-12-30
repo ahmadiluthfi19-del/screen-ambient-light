@@ -1,0 +1,24 @@
+{
+  "name": "screen-ambient-light",
+  "version": "1.0.0",
+  "description": "Custom desktop ambient screen lighting",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.ren.screenambientlight",
+    "productName": "Screen Ambient Light",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "devDependencies": {
+    "electron": "^40.0.0",
+    "electron-builder": "^26.18.0"
+  }
+}
